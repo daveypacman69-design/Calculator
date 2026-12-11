@@ -1,0 +1,3 @@
+# Calculator PWA
+Upload the contents of this folder to the root of a GitHub repository. In Settings > Pages choose Deploy from a branch, main, / (root), Save. Open the published HTTPS URL in Safari, tap Share > Add to Home Screen, enable Open as Web App if shown, then Add.
+Enter 2580 and = to navigate to official WhatsApp Web. This leaves the calculator; WhatsApp may open in Safari or another app, require desktop mode or a linked device, or refuse mobile access. No iframe or proxy is used. Reopen Calculator from Home Screen to return. The PIN is public client-side code, not authentication. The calculator can work offline after its assets are cached; WhatsApp requires internet. Change PIN in app.js. No dependencies or build step. Not tested on iPhone.
